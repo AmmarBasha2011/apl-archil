@@ -1,0 +1,20 @@
+{
+  "name": "archil",
+  "package": "archil",
+  "version": "1.0.0",
+  "title": "مكتبة archil — مكتبة archil للغة APL للغة APL",
+  "description": "مكتبة archil للغة APL. كلمات عربية للغة APL تلف حزمة archil.",
+  "entry": "archil_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "archil"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "archil"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-archil"
+}
