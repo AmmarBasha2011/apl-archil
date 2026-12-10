@@ -3,7 +3,7 @@
  "package": "archil",
  "version": "1.0.0",
  "title": "مكتبة archil للغة APL",
- "description": "مكتبة archil للغة APL. كلمات عربية للغة APL تلف حزمة archil.",
+ "description": "التعامل مع أقراص Archil وصناديقها الرملية بأسماء عربية: إنشاء المفاتيح والأقراص والصناديق.",
  "entry": "archil_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
